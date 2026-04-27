@@ -8,6 +8,7 @@ import {
     NavigationMenuTrigger,
 } from "@/components/ui/navigation-menu"
 import Link from "next/link";
+import { User2Icon } from "lucide-react";
 
 function Navbar() {
     return (
@@ -53,6 +54,7 @@ function Navbar() {
                         </NavigationMenuList>
                     </NavigationMenu>
                 </div>
+                <User2Icon size={16}/>
             </div>
         </nav>
     )
